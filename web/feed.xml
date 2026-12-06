@@ -5,98 +5,98 @@
 <link>https://namastex888.github.io/dehype/index.html</link>
 <description>Ten AI stories from the last 24 hours, with their evidence and where each spread: attention in our sample, not a verdict on truth.</description>
 <language>en</language>
-<lastBuildDate>Sat, 05 Dec 2026 14:35:06 GMT</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 14:40:48 GMT</lastBuildDate>
 <docs>https://www.rssboard.org/rss-specification</docs>
 <atom:link href="https://namastex888.github.io/dehype/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>Did AI rediscover a cryptographic attack NSA had known since 2015?</title>
-<link>https://namastex888.github.io/dehype/stories.html#s:a25d8414268e</link>
-<guid isPermaLink="false">s:a25d8414268e</guid>
-<pubDate>Sat, 05 Dec 2026 14:35:06 GMT</pubDate>
+<title>I gave Claude a $100 drone and some instructions</title>
+<link>https://namastex888.github.io/dehype/stories.html#s:467b8b7b96d0</link>
+<guid isPermaLink="false">s:467b8b7b96d0</guid>
+<pubDate>Sun, 06 Dec 2026 14:40:48 GMT</pubDate>
 <category domain="https://namastex888.github.io/dehype/method.html">proposed by the pipeline, not reviewed</category>
 <dc:language>und</dc:language>
-<description>&lt;p&gt;new today · news&lt;/p&gt;&lt;p&gt;Verdict: proposed by the pipeline, not reviewed&lt;/p&gt;&lt;p&gt;Voices: 2 · Networks: HN 1 · Reddit 1&lt;/p&gt;&lt;p&gt;Newsletters: not fetched · Lab post: no · HN points: 945&lt;/p&gt;&lt;p&gt;6 of 7 sources fetched in full · Newsletter partial&lt;/p&gt;&lt;p&gt;Posts shown:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;HN: &lt;a href=&quot;https://news.ycombinator.com/item?id=50762585&quot; lang=&quot;und&quot;&gt;Did AI rediscover a cryptographic attack NSA had known since 2015?&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Reddit: 1 post counted, not shown&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;the story&amp;apos;s own links:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://an.dywa.ng/ecc.html&quot;&gt;https://an.dywa.ng/ecc.html&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href=&quot;https://namastex888.github.io/dehype/stories.html#s:a25d8414268e&quot;&gt;Evidence record&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;new today · news&lt;/p&gt;&lt;p&gt;Verdict: proposed by the pipeline, not reviewed&lt;/p&gt;&lt;p&gt;Voices: 2 · Networks: HN 1 · Mastodon 1&lt;/p&gt;&lt;p&gt;Newsletters: not fetched · Lab post: no · HN points: 255&lt;/p&gt;&lt;p&gt;6 of 7 sources fetched in full · Newsletter partial&lt;/p&gt;&lt;p&gt;Posts shown:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;HN: &lt;a href=&quot;https://news.ycombinator.com/item?id=50778976&quot; lang=&quot;und&quot;&gt;I gave Claude a $100 drone and some instructions&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Mastodon: 1 post counted, not shown&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;the story&amp;apos;s own links:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://oleksgorpynich.com/blog/claude-drone&quot;&gt;https://oleksgorpynich.com/blog/claude-drone&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href=&quot;https://namastex888.github.io/dehype/stories.html#s:467b8b7b96d0&quot;&gt;Evidence record&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>Claude still falls for old jailbreak exploits</title>
-<link>https://namastex888.github.io/dehype/stories.html#s:df4b60e21bc0</link>
-<guid isPermaLink="false">s:df4b60e21bc0</guid>
-<pubDate>Sat, 05 Dec 2026 14:35:06 GMT</pubDate>
+<title>Plato&apos;s Key-a rotation and a global scale let an LLM use other&apos;s representations</title>
+<link>https://namastex888.github.io/dehype/stories.html#s:0e5f92e0bf82</link>
+<guid isPermaLink="false">s:0e5f92e0bf82</guid>
+<pubDate>Sun, 06 Dec 2026 14:40:48 GMT</pubDate>
 <category domain="https://namastex888.github.io/dehype/method.html">proposed by the pipeline, not reviewed</category>
 <dc:language>und</dc:language>
-<description>&lt;p&gt;new today · news&lt;/p&gt;&lt;p&gt;Verdict: proposed by the pipeline, not reviewed&lt;/p&gt;&lt;p&gt;Voices: 3 · Networks: HN 1 · Mastodon 2&lt;/p&gt;&lt;p&gt;Newsletters: not fetched · Lab post: no · HN points: 381&lt;/p&gt;&lt;p&gt;6 of 7 sources fetched in full · Newsletter partial&lt;/p&gt;&lt;p&gt;Posts shown:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;HN: &lt;a href=&quot;https://news.ycombinator.com/item?id=50764475&quot; lang=&quot;und&quot;&gt;Claude still falls for old jailbreak exploits&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Mastodon: 2 posts counted, not shown&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;the story&amp;apos;s own links:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://spectrum.ieee.org/anthropic-ipo-security&quot;&gt;https://spectrum.ieee.org/anthropic-ipo-security&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href=&quot;https://namastex888.github.io/dehype/stories.html#s:df4b60e21bc0&quot;&gt;Evidence record&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;new today · news&lt;/p&gt;&lt;p&gt;Verdict: proposed by the pipeline, not reviewed&lt;/p&gt;&lt;p&gt;Voices: 2 · Networks: HN 1 · Mastodon 1&lt;/p&gt;&lt;p&gt;Newsletters: not fetched · Lab post: no · HN points: 90&lt;/p&gt;&lt;p&gt;6 of 7 sources fetched in full · Newsletter partial&lt;/p&gt;&lt;p&gt;Posts shown:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;HN: &lt;a href=&quot;https://news.ycombinator.com/item?id=50780294&quot; lang=&quot;und&quot;&gt;Plato&amp;apos;s Key-a rotation and a global scale let an LLM use other&amp;apos;s representations&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Mastodon: 1 post counted, not shown&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;the story&amp;apos;s own links:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key&quot;&gt;https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href=&quot;https://namastex888.github.io/dehype/stories.html#s:0e5f92e0bf82&quot;&gt;Evidence record&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>C64 3D first person game written in assembly by an LLM</title>
-<link>https://namastex888.github.io/dehype/stories.html#s:e3b9840202b2</link>
-<guid isPermaLink="false">s:e3b9840202b2</guid>
-<pubDate>Sat, 05 Dec 2026 14:35:06 GMT</pubDate>
+<title>Claude Coke: Would Al agents buy cocaine from the dark web?</title>
+<link>https://namastex888.github.io/dehype/stories.html#s:603a8a9f7c50</link>
+<guid isPermaLink="false">s:603a8a9f7c50</guid>
+<pubDate>Sun, 06 Dec 2026 14:40:48 GMT</pubDate>
 <category domain="https://namastex888.github.io/dehype/method.html">proposed by the pipeline, not reviewed</category>
 <dc:language>und</dc:language>
-<description>&lt;p&gt;new today · news&lt;/p&gt;&lt;p&gt;Verdict: proposed by the pipeline, not reviewed&lt;/p&gt;&lt;p&gt;Voices: 3 · Networks: HN 1 · Mastodon 2&lt;/p&gt;&lt;p&gt;Newsletters: not fetched · Lab post: no · HN points: 124&lt;/p&gt;&lt;p&gt;6 of 7 sources fetched in full · Newsletter partial&lt;/p&gt;&lt;p&gt;Posts shown:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;HN: &lt;a href=&quot;https://news.ycombinator.com/item?id=50765708&quot; lang=&quot;und&quot;&gt;C64 3D first person game written in assembly by an LLM&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Mastodon: 2 posts counted, not shown&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;the story&amp;apos;s own links:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/needlestack/lest-c64&quot;&gt;https://github.com/needlestack/lest-c64&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href=&quot;https://namastex888.github.io/dehype/stories.html#s:e3b9840202b2&quot;&gt;Evidence record&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;new today · news&lt;/p&gt;&lt;p&gt;Verdict: proposed by the pipeline, not reviewed&lt;/p&gt;&lt;p&gt;Voices: 2 · Networks: HN 1 · Mastodon 1&lt;/p&gt;&lt;p&gt;Newsletters: not fetched · Lab post: no · HN points: 108&lt;/p&gt;&lt;p&gt;6 of 7 sources fetched in full · Newsletter partial&lt;/p&gt;&lt;p&gt;Posts shown:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;HN: &lt;a href=&quot;https://news.ycombinator.com/item?id=50779417&quot; lang=&quot;und&quot;&gt;Claude Coke: Would Al agents buy cocaine from the dark web?&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Mastodon: 1 post counted, not shown&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;the story&amp;apos;s own links:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://ghollbeck.github.io/claude-coke-blog/&quot;&gt;https://ghollbeck.github.io/claude-coke-blog/&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href=&quot;https://namastex888.github.io/dehype/stories.html#s:603a8a9f7c50&quot;&gt;Evidence record&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>A growing number of people are turning to AI-powered adult dolls for both physical intimacy and emotional connection as social isolation increases globally (K. Oanh Ha/Bloomberg)</title>
-<link>https://namastex888.github.io/dehype/stories.html#s:c285d45a02c6</link>
-<guid isPermaLink="false">s:c285d45a02c6</guid>
-<pubDate>Sat, 05 Dec 2026 14:35:06 GMT</pubDate>
+<title>Google Antigravity hits 5M weekly users and resets Gemini quotas</title>
+<link>https://namastex888.github.io/dehype/stories.html#s:ccefadfb0c43</link>
+<guid isPermaLink="false">s:ccefadfb0c43</guid>
+<pubDate>Sun, 06 Dec 2026 14:40:48 GMT</pubDate>
 <category domain="https://namastex888.github.io/dehype/method.html">proposed by the pipeline, not reviewed</category>
-<dc:language>en-US</dc:language>
-<description>&lt;p&gt;new today · news&lt;/p&gt;&lt;p&gt;Verdict: proposed by the pipeline, not reviewed&lt;/p&gt;&lt;p&gt;Voices: 2 · Networks: Mastodon 1&lt;/p&gt;&lt;p&gt;Newsletters: 1 · Lab post: no · HN points: 0&lt;/p&gt;&lt;p&gt;6 of 7 sources fetched in full · Newsletter partial&lt;/p&gt;&lt;p&gt;Posts shown:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Mastodon: 1 post counted, not shown&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;the story&amp;apos;s own links:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://www.techmeme.com/261205/p8#a261205p8&quot;&gt;https://www.techmeme.com/261205/p8#a261205p8&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href=&quot;https://namastex888.github.io/dehype/stories.html#s:c285d45a02c6&quot;&gt;Evidence record&lt;/a&gt;&lt;/p&gt;</description>
+<dc:language>und</dc:language>
+<description>&lt;p&gt;new today · news&lt;/p&gt;&lt;p&gt;Verdict: proposed by the pipeline, not reviewed&lt;/p&gt;&lt;p&gt;Voices: 2 · Networks: HN 1 · Bluesky 1&lt;/p&gt;&lt;p&gt;Newsletters: not fetched · Lab post: no · HN points: 28&lt;/p&gt;&lt;p&gt;6 of 7 sources fetched in full · Newsletter partial&lt;/p&gt;&lt;p&gt;Posts shown:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;HN: &lt;a href=&quot;https://news.ycombinator.com/item?id=50780801&quot; lang=&quot;und&quot;&gt;Google Antigravity hits 5M weekly users and resets Gemini quotas&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;the story&amp;apos;s own links:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset&quot;&gt;https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href=&quot;https://namastex888.github.io/dehype/stories.html#s:ccefadfb0c43&quot;&gt;Evidence record&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>YouTube cuts &quot;fully AI&quot; songs from music subscription payouts and adds voice-mimicry detection for artists</title>
-<link>https://namastex888.github.io/dehype/stories.html#s:dc6fc45dbf91</link>
-<guid isPermaLink="false">s:dc6fc45dbf91</guid>
-<pubDate>Sat, 05 Dec 2026 14:35:06 GMT</pubDate>
+<title>Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters</title>
+<link>https://namastex888.github.io/dehype/stories.html#s:436008d47b86</link>
+<guid isPermaLink="false">s:436008d47b86</guid>
+<pubDate>Sun, 06 Dec 2026 14:40:48 GMT</pubDate>
 <category domain="https://namastex888.github.io/dehype/method.html">proposed by the pipeline, not reviewed</category>
-<dc:language>en-US</dc:language>
-<description>&lt;p&gt;new today · news&lt;/p&gt;&lt;p&gt;Verdict: proposed by the pipeline, not reviewed&lt;/p&gt;&lt;p&gt;Voices: 1 · Networks: —&lt;/p&gt;&lt;p&gt;Newsletters: 1 · Lab post: no · HN points: 0&lt;/p&gt;&lt;p&gt;6 of 7 sources fetched in full · Newsletter partial&lt;/p&gt;&lt;p&gt;the story&amp;apos;s own links:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/&quot;&gt;https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href=&quot;https://namastex888.github.io/dehype/stories.html#s:dc6fc45dbf91&quot;&gt;Evidence record&lt;/a&gt;&lt;/p&gt;</description>
+<dc:language>und</dc:language>
+<description>&lt;p&gt;new today · news&lt;/p&gt;&lt;p&gt;Verdict: proposed by the pipeline, not reviewed&lt;/p&gt;&lt;p&gt;Voices: 2 · Networks: HN 1 · Mastodon 1&lt;/p&gt;&lt;p&gt;Newsletters: not fetched · Lab post: no · HN points: 28&lt;/p&gt;&lt;p&gt;6 of 7 sources fetched in full · Newsletter partial&lt;/p&gt;&lt;p&gt;Posts shown:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;HN: &lt;a href=&quot;https://news.ycombinator.com/item?id=50778122&quot; lang=&quot;und&quot;&gt;Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Mastodon: 1 post counted, not shown&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;the story&amp;apos;s own links:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://d20bench.com&quot;&gt;https://d20bench.com&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href=&quot;https://namastex888.github.io/dehype/stories.html#s:436008d47b86&quot;&gt;Evidence record&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast</title>
-<link>https://namastex888.github.io/dehype/stories.html#s:b16d7c2880ac</link>
-<guid isPermaLink="false">s:b16d7c2880ac</guid>
-<pubDate>Sat, 05 Dec 2026 14:35:06 GMT</pubDate>
+<title>Intel Xe3 vs Apple M2 bfloat16 gap</title>
+<link>https://namastex888.github.io/dehype/stories.html#s:5d04b281c2f3</link>
+<guid isPermaLink="false">s:5d04b281c2f3</guid>
+<pubDate>Sun, 06 Dec 2026 14:40:48 GMT</pubDate>
 <category domain="https://namastex888.github.io/dehype/method.html">proposed by the pipeline, not reviewed</category>
-<dc:language>en-US</dc:language>
-<description>&lt;p&gt;new today · news&lt;/p&gt;&lt;p&gt;Verdict: proposed by the pipeline, not reviewed&lt;/p&gt;&lt;p&gt;Voices: 1 · Networks: —&lt;/p&gt;&lt;p&gt;Newsletters: 1 · Lab post: no · HN points: 0&lt;/p&gt;&lt;p&gt;6 of 7 sources fetched in full · Newsletter partial&lt;/p&gt;&lt;p&gt;the story&amp;apos;s own links:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/&quot;&gt;https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href=&quot;https://namastex888.github.io/dehype/stories.html#s:b16d7c2880ac&quot;&gt;Evidence record&lt;/a&gt;&lt;/p&gt;</description>
+<dc:language>und</dc:language>
+<description>&lt;p&gt;new today · news&lt;/p&gt;&lt;p&gt;Verdict: proposed by the pipeline, not reviewed&lt;/p&gt;&lt;p&gt;Voices: 2 · Networks: Lobsters 1 · Mastodon 1&lt;/p&gt;&lt;p&gt;Newsletters: not fetched · Lab post: no · HN points: 0&lt;/p&gt;&lt;p&gt;6 of 7 sources fetched in full · Newsletter partial&lt;/p&gt;&lt;p&gt;Posts shown:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Lobsters: &lt;a href=&quot;https://lobste.rs/s/k23mxz/intel_xe3_vs_apple_m2_bfloat16_gap&quot; lang=&quot;und&quot;&gt;Intel Xe3 vs Apple M2 bfloat16 gap&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Mastodon: 1 post counted, not shown&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;the story&amp;apos;s own links:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/&quot;&gt;https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href=&quot;https://namastex888.github.io/dehype/stories.html#s:5d04b281c2f3&quot;&gt;Evidence record&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>AI Makes Breakthroughs in Cryptography</title>
-<link>https://namastex888.github.io/dehype/stories.html#s:1bf7d5b33c4f</link>
-<guid isPermaLink="false">s:1bf7d5b33c4f</guid>
-<pubDate>Sat, 05 Dec 2026 14:35:06 GMT</pubDate>
+<title>Alibaba Drops Qwen4-35B-A3B as Its First Open-Weight Model With 1M Token Context</title>
+<link>https://namastex888.github.io/dehype/stories.html#s:aed31aaea2e7</link>
+<guid isPermaLink="false">s:aed31aaea2e7</guid>
+<pubDate>Sun, 06 Dec 2026 14:40:48 GMT</pubDate>
 <category domain="https://namastex888.github.io/dehype/method.html">proposed by the pipeline, not reviewed</category>
 <dc:language>en</dc:language>
-<description>&lt;p&gt;new today · news&lt;/p&gt;&lt;p&gt;Verdict: proposed by the pipeline, not reviewed&lt;/p&gt;&lt;p&gt;Voices: 1 · Networks: —&lt;/p&gt;&lt;p&gt;Newsletters: 1 · Lab post: no · HN points: 0&lt;/p&gt;&lt;p&gt;6 of 7 sources fetched in full · Newsletter partial&lt;/p&gt;&lt;p&gt;the story&amp;apos;s own links:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://thezvi.wordpress.com/2026/12/05/ai-makes-breakthroughs-in-cryptography/&quot;&gt;https://thezvi.wordpress.com/2026/12/05/ai-makes-breakthroughs-in-cryptography/&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href=&quot;https://namastex888.github.io/dehype/stories.html#s:1bf7d5b33c4f&quot;&gt;Evidence record&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;new today · news&lt;/p&gt;&lt;p&gt;Verdict: proposed by the pipeline, not reviewed&lt;/p&gt;&lt;p&gt;Voices: 2 · Networks: Bluesky 1&lt;/p&gt;&lt;p&gt;Newsletters: 1 · Lab post: no · HN points: 0&lt;/p&gt;&lt;p&gt;6 of 7 sources fetched in full · Newsletter partial&lt;/p&gt;&lt;p&gt;the story&amp;apos;s own links:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://alphasignal.ai/model/alibaba-drops-qwen4-35b-a3b-as-its-first-open-weight-model-with-1m-token-context?utm_source=rss&amp;amp;utm_medium=feed&quot;&gt;https://alphasignal.ai/model/alibaba-drops-qwen4-35b-a3b-as-its-first-open-weight-model-with-1m-token-context?utm_source=rss&amp;amp;utm_medium=feed&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href=&quot;https://namastex888.github.io/dehype/stories.html#s:aed31aaea2e7&quot;&gt;Evidence record&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>Alibaba&apos;s Qwen3-8B-Base Matches 14B Models at Half the Training Cost</title>
-<link>https://namastex888.github.io/dehype/stories.html#s:64f37686ff15</link>
-<guid isPermaLink="false">s:64f37686ff15</guid>
-<pubDate>Sat, 05 Dec 2026 14:35:06 GMT</pubDate>
-<category domain="https://namastex888.github.io/dehype/method.html">proposed by the pipeline, not reviewed</category>
-<dc:language>en</dc:language>
-<description>&lt;p&gt;new today · news&lt;/p&gt;&lt;p&gt;Verdict: proposed by the pipeline, not reviewed&lt;/p&gt;&lt;p&gt;Voices: 1 · Networks: —&lt;/p&gt;&lt;p&gt;Newsletters: 1 · Lab post: no · HN points: 0&lt;/p&gt;&lt;p&gt;6 of 7 sources fetched in full · Newsletter partial&lt;/p&gt;&lt;p&gt;the story&amp;apos;s own links:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://alphasignal.ai/model/alibaba-s-qwen3-8b-base-matches-14b-models-at-half-the-training-cost?utm_source=rss&amp;amp;utm_medium=feed&quot;&gt;https://alphasignal.ai/model/alibaba-s-qwen3-8b-base-matches-14b-models-at-half-the-training-cost?utm_source=rss&amp;amp;utm_medium=feed&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href=&quot;https://namastex888.github.io/dehype/stories.html#s:64f37686ff15&quot;&gt;Evidence record&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>OpenAI denies Martin Shkreli&apos;s unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption</title>
-<link>https://namastex888.github.io/dehype/stories.html#s:7e185c587472</link>
-<guid isPermaLink="false">s:7e185c587472</guid>
-<pubDate>Sat, 05 Dec 2026 14:35:06 GMT</pubDate>
+<title>Quoting Joint statement from OpenAI and Anthropic</title>
+<link>https://namastex888.github.io/dehype/stories.html#s:eae8be890443</link>
+<guid isPermaLink="false">s:eae8be890443</guid>
+<pubDate>Sun, 06 Dec 2026 14:40:48 GMT</pubDate>
 <category domain="https://namastex888.github.io/dehype/method.html">proposed by the pipeline, not reviewed</category>
 <dc:language>en-US</dc:language>
-<description>&lt;p&gt;new today · news&lt;/p&gt;&lt;p&gt;Verdict: proposed by the pipeline, not reviewed&lt;/p&gt;&lt;p&gt;Voices: 1 · Networks: —&lt;/p&gt;&lt;p&gt;Newsletters: 1 · Lab post: no · HN points: 0&lt;/p&gt;&lt;p&gt;6 of 7 sources fetched in full · Newsletter partial&lt;/p&gt;&lt;p&gt;the story&amp;apos;s own links:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/&quot;&gt;https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href=&quot;https://namastex888.github.io/dehype/stories.html#s:7e185c587472&quot;&gt;Evidence record&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;new today · news&lt;/p&gt;&lt;p&gt;Verdict: proposed by the pipeline, not reviewed&lt;/p&gt;&lt;p&gt;Voices: 2 · Networks: Bluesky 1&lt;/p&gt;&lt;p&gt;Newsletters: 1 · Lab post: no · HN points: 0&lt;/p&gt;&lt;p&gt;6 of 7 sources fetched in full · Newsletter partial&lt;/p&gt;&lt;p&gt;the story&amp;apos;s own links:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/&quot;&gt;https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href=&quot;https://namastex888.github.io/dehype/stories.html#s:eae8be890443&quot;&gt;Evidence record&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>OpenAI&apos;s latest AI models can now break into a complex simulated network without any human help</title>
-<link>https://namastex888.github.io/dehype/stories.html#s:3aed1989b83f</link>
-<guid isPermaLink="false">s:3aed1989b83f</guid>
-<pubDate>Sat, 05 Dec 2026 14:35:06 GMT</pubDate>
+<title>Anthropic and OpenAI confirm their researchers found &quot;weaknesses in some of the cryptography that protects the internet&quot;, but the findings don&apos;t affect NIST PQC (Anthropic)</title>
+<link>https://namastex888.github.io/dehype/stories.html#s:ad2a6b248350</link>
+<guid isPermaLink="false">s:ad2a6b248350</guid>
+<pubDate>Sun, 06 Dec 2026 14:40:48 GMT</pubDate>
 <category domain="https://namastex888.github.io/dehype/method.html">proposed by the pipeline, not reviewed</category>
 <dc:language>en-US</dc:language>
-<description>&lt;p&gt;new today · news&lt;/p&gt;&lt;p&gt;Verdict: proposed by the pipeline, not reviewed&lt;/p&gt;&lt;p&gt;Voices: 1 · Networks: —&lt;/p&gt;&lt;p&gt;Newsletters: 1 · Lab post: no · HN points: 0&lt;/p&gt;&lt;p&gt;6 of 7 sources fetched in full · Newsletter partial&lt;/p&gt;&lt;p&gt;the story&amp;apos;s own links:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/&quot;&gt;https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href=&quot;https://namastex888.github.io/dehype/stories.html#s:3aed1989b83f&quot;&gt;Evidence record&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;new today · news&lt;/p&gt;&lt;p&gt;Verdict: proposed by the pipeline, not reviewed&lt;/p&gt;&lt;p&gt;Voices: 2 · Networks: Bluesky 1&lt;/p&gt;&lt;p&gt;Newsletters: 1 · Lab post: no · HN points: 0&lt;/p&gt;&lt;p&gt;6 of 7 sources fetched in full · Newsletter partial&lt;/p&gt;&lt;p&gt;the story&amp;apos;s own links:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://www.techmeme.com/261205/p12#a261205p12&quot;&gt;https://www.techmeme.com/261205/p12#a261205p12&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href=&quot;https://namastex888.github.io/dehype/stories.html#s:ad2a6b248350&quot;&gt;Evidence record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Less news coverage pushed Claude users to seek more voting guidance</title>
+<link>https://namastex888.github.io/dehype/stories.html#s:bb7cb332e61c</link>
+<guid isPermaLink="false">s:bb7cb332e61c</guid>
+<pubDate>Sun, 06 Dec 2026 14:40:48 GMT</pubDate>
+<category domain="https://namastex888.github.io/dehype/method.html">proposed by the pipeline, not reviewed</category>
+<dc:language>en-US</dc:language>
+<description>&lt;p&gt;new today · news&lt;/p&gt;&lt;p&gt;Verdict: proposed by the pipeline, not reviewed&lt;/p&gt;&lt;p&gt;Voices: 1 · Networks: —&lt;/p&gt;&lt;p&gt;Newsletters: 1 · Lab post: no · HN points: 0&lt;/p&gt;&lt;p&gt;6 of 7 sources fetched in full · Newsletter partial&lt;/p&gt;&lt;p&gt;the story&amp;apos;s own links:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/&quot;&gt;https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href=&quot;https://namastex888.github.io/dehype/stories.html#s:bb7cb332e61c&quot;&gt;Evidence record&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
